@@ -1,0 +1,13 @@
+aws_region   = "ap-south-1"
+project_name = "SecureClaim"
+environment  = "dev"
+
+kms_key_alias = "alias/secureclaim-key"
+
+app_users_table_name = "AppUsers"
+claims_table_name    = "Claims"
+
+document_bucket_name = "YOUR_S3_BUCKET_NAME"
+
+cognito_user_pool_id = "YOUR_USER_POOL_ID"
+cognito_client_id    = "YOUR_CLIENT_ID"

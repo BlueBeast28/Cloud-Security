@@ -1,0 +1,1 @@
+export async function dynamoUsers(c,db){const {GetCommand}=await import('@aws-sdk/lib-dynamodb');return {get:async userId=>(await db.send(new GetCommand({TableName:c.users,Key:{userId},ConsistentRead:true}))).Item};}

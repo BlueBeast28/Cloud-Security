@@ -1,0 +1,1 @@
+export const roles={CLAIMANT:'Claimant',REVIEWER:'Claims Reviewer',OFFICER:'Insurance Officer'};export const tenants={T001:'ABC Technologies',T002:'XYZ Technologies'};export const statuses=['PENDING','REVIEWED','APPROVED','REJECTED'];export const MAX_PDF=2*1024*1024;

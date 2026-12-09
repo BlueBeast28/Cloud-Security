@@ -1,0 +1,1 @@
+export const permissions=Object.freeze({CLAIMANT:['submit','list','get','download','profile'],REVIEWER:['list','get','download','review','profile'],OFFICER:['list','get','download','decide','profile']});

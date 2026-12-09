@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {fixture} from './helpers.js';
+test('only one concurrent decision succeeds',async t=>{const f=await fixture(t);assert.equal((await f.call('review','U004','CLM-001',{})).statusCode,200);const results=await Promise.all(['APPROVED','REJECTED'].map(outcome=>f.call('decide','U006','CLM-001',{outcome,notes:'Synthetic decision'})));assert.deepEqual(results.map(x=>x.statusCode).sort(),[200,409]);});

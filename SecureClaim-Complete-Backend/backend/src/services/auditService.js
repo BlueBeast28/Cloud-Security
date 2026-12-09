@@ -1,0 +1,1 @@
+import {logger} from '../utils/logger.js';export function auditService(c){const write=logger(c);return (req,user,action,status,rule)=>write({eventType:'AUTHORIZATION_DECISION',requestId:req.id,userId:user?.userId||null,tenantId:user?.tenantId||null,role:user?.role||null,action,resourceId:req.claimId||null,decision:status<400?'ALLOW':'DENY',statusCode:status,rule});}

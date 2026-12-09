@@ -1,0 +1,1 @@
+export const money=n=>new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR'}).format(n);export const date=s=>s?new Date(s).toLocaleString('en-IN'):'—';export const label=s=>s?s[0]+s.slice(1).toLowerCase():'—';

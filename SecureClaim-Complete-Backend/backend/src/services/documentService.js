@@ -1,0 +1,1 @@
+import {fail} from '../utils/errors.js';export function documentService(storage){return {save:(key,bytes)=>storage.put(key,bytes),remove:key=>storage.remove(key),download:claim=>{if(!claim.documentKey)fail(404,'DOCUMENT_NOT_FOUND');return storage.get(claim.documentKey);}};}

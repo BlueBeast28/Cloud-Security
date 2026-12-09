@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {fixture} from './helpers.js';
+test('tenant, ownership and role boundaries',async t=>{const f=await fixture(t);for(const [a,u,id] of [['get','U001','CLM-002'],['get','U004','CLM-003'],['review','U001','CLM-001'],['decide','U001','CLM-001'],['review','U005','CLM-001']])assert.equal((await f.call(a,u,id)).statusCode,403);const x=JSON.parse((await f.call('list','U004')).body).data;assert.equal(x.length,2);assert.ok(x.every(y=>y.tenantId==='T001'));});

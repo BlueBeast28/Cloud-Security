@@ -1,0 +1,52 @@
+# Terraform provider plugins
+.terraform/
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+
+# Variable values
+*.tfvars
+*.tfvars.json
+
+!terraform.tfvars.example
+
+# Terraform plans
+*.tfplan
+tfplan
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Local override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Deployment packages
+*.zip
+build/
+dist/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Terraform state and plans
+*.tfstate
+*.tfstate.*
+*.tfplan
+.terraform/

@@ -1,0 +1,1 @@
+export function rateLimiter(limit,windowMs=60000){const map=new Map();return key=>{const now=Date.now();for(const [k,v] of map)if(v.until<=now)map.delete(k);const v=map.get(key)||{count:0,until:now+windowMs};v.count++;map.set(key,v);return v.count<=limit;};}

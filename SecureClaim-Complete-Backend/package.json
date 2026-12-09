@@ -1,0 +1,1 @@
+{"name":"secureclaim","version":"1.0.0","private":true,"workspaces":["backend","frontend"],"engines":{"node":">=22"},"scripts":{"test":"npm test --workspace backend","dev:backend":"npm run dev --workspace backend"}}

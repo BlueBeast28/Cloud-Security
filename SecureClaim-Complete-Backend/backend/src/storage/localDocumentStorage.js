@@ -1,0 +1,2 @@
+import {mkdir,writeFile,readFile,unlink} from 'node:fs/promises';import {join} from 'node:path';
+export function localDocuments(c){function path(key){if(!/^[A-Za-z0-9_-]+\/[A-Za-z0-9_-]+\/[A-Za-z0-9_-]+\.pdf$/.test(key))throw Error('Invalid storage key');return join(c.data,'documents',key);}return {put:async(k,b)=>{const p=path(k);await mkdir(join(p,'..'),{recursive:true});await writeFile(p,b,{mode:0o600,flag:'wx'});},get:k=>readFile(path(k)),remove:k=>unlink(path(k))};}

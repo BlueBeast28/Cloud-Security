@@ -1,0 +1,1 @@
+import {Navigate,Outlet} from 'react-router-dom';import {useAuth} from '../hooks/useAuth.js';export default function RoleRoute({role}){return useAuth().user?.role===role?<Outlet/>:<Navigate to="/unauthorized" replace/>;}
